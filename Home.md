@@ -1,18 +1,16 @@
 # Requirements
-'''
-### [GEANT4v10.6.3](https://github.com/Geant4/geant4/releases/tag/v10.6.3)
-
-### [HDF5](https://www.hdfgroup.org/solutions/hdf5/)
-
+```
+[GEANT4v10.6.3](https://github.com/Geant4/geant4/releases/tag/v10.6.3)
+[HDF5](https://www.hdfgroup.org/solutions/hdf5/)
 or
 sudo apt-get install libhdf5-serial-dev(UBUNTU)
-
+```
 ### CMake
+```
 sudo apt-get install cmake (UBUNTU)
-
-'''
+```
 # Instalation for ubuntu.
-'''
+```
 git clone -b CRAB https://github.com/ilkerparmaksiz/nexus
 cd nexus
 mkdir build
@@ -21,7 +19,7 @@ cmake ..
 if there is no error
 make -j4
 sudo make install
-'''
+```
 
 # Running
 ### Interactive mode
