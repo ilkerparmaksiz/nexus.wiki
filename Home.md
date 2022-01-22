@@ -1,8 +1,9 @@
 # Requirements
-```
+### GEANT4
 [GEANT4v10.6.3](https://github.com/Geant4/geant4/releases/tag/v10.6.3)
+### HDF5
 [HDF5](https://www.hdfgroup.org/solutions/hdf5/)
-or
+```
 sudo apt-get install libhdf5-serial-dev(UBUNTU)
 ```
 ### CMake
@@ -22,10 +23,11 @@ sudo make install
 ```
 
 # Running
-```
 ### Interactive mode
+```
 ./build/source/nexus -i macros/CRAB/CRAB_CS137_init.mac
-
+```
 ### batch mode
+```
 ./build/source/nexus -n 1 macros/CRAB/CRAB_CS137_init.mac
 ```
