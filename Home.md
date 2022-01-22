@@ -22,8 +22,10 @@ sudo make install
 ```
 
 # Running
+```
 ### Interactive mode
 ./build/source/nexus -i macros/CRAB/CRAB_CS137_init.mac
 
 ### batch mode
 ./build/source/nexus -n 1 macros/CRAB/CRAB_CS137_init.mac
+```
